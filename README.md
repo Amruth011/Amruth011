@@ -16,7 +16,7 @@ I'm an **AI Engineer** focused on agentic systems and RAG. B.Tech in AI & Data S
 
 ### 💼 Experience
 
-* **Taar.AI, SDE Intern:** backend work in Kotlin/Dropwizard: authentication service and REST API, containerized and deployed to Kubernetes via Azure Container Registry.
+* **Taar.AI, SDE Intern (Sep-Sep 2026) :** backend work in Kotlin/Dropwizard: authentication service and REST API, containerized and deployed to Kubernetes via Azure Container Registry.
 * **iStudio Technologies, Data Science Intern (Feb–May 2026):** built an analytics dashboard with an ROI simulation module; worked on ML pipelines and exploratory analysis in Python.
 
 ---
